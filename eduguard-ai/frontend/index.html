@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>EduGuard AI</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="container">
+    <h1>EduGuard AI Dashboard</h1>
+
+    <div class="card" id="subjects">
+        <input type="number" placeholder="Enter Marks" class="subject">
+
+        <button onclick="addSubject()">+ Add Subject</button>
+        <button onclick="analyze()">Analyze</button>
+    </div>
+
+    <div id="risk"></div>
+
+    <div class="chart-container">
+        <canvas id="chart"></canvas>
+    </div>
+
+    <div id="result"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

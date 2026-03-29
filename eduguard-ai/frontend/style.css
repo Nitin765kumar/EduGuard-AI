@@ -1,0 +1,98 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    margin: 0;
+    color: white;
+    text-align: center;
+}
+
+.container {
+    padding: 30px;
+}
+
+h1 {
+    margin-bottom: 20px;
+    animation: fadeIn 1s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.card {
+    background: rgba(255,255,255,0.1);
+    padding: 20px;
+    border-radius: 12px;
+    width: 300px;
+    margin: auto;
+    backdrop-filter: blur(10px);
+}
+
+.subject {
+    display: block;
+    margin: 10px auto;
+    padding: 10px;
+    width: 80%;
+    border: none;
+    border-radius: 6px;
+}
+
+button {
+    padding: 10px 15px;
+    margin: 5px;
+    background: #00c6ff;
+    border: none;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #0072ff;
+}
+
+#risk {
+    margin-top: 20px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.chart-container {
+    width: 100%;
+    max-width: 500px;
+    height: 250px;
+    margin: 30px auto;
+}
+
+#result {
+    margin-top: 20px;
+}
+
+/* 🔥 Plan Card */
+.plan-card {
+    background: rgba(255,255,255,0.15);
+    padding: 20px;
+    border-radius: 12px;
+    margin-top: 20px;
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: left;
+    backdrop-filter: blur(12px);
+}
+
+.motivation {
+    margin-top: 10px;
+    font-weight: bold;
+    color: #ffe66d;
+}
+
+/* 🔥 Weak subject tags */
+.tag {
+    background: #ff6b6b;
+    padding: 5px 10px;
+    border-radius: 6px;
+    margin: 2px;
+    display: inline-block;
+}
