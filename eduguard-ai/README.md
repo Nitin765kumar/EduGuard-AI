@@ -110,12 +110,16 @@ python app.py
 Open frontend/index.html in browser
 
 📸 Screenshots
+<img width="929" height="889" alt="Screenshot 2026-03-29 212606" src="https://github.com/user-attachments/asset
+<img width="929" height="523" alt="Screenshot 2026-03-29 212801" src="https://github.com/user-attachments/assets/f4f0d75b-185d-4a97-8f9f-803aad9b4d5f" />
+s/3db22083-00e9-4b2f-94df-7c2d66201799" />
+<img width="935" height="513" alt="Screenshot 2026-03-29 212812" src="https://github.com/user-attachments/assets/d3d614a7-5572-4ea3-bb55-3e7189c18805" />
+<img width="915" height="413" alt="Screenshot 2026-03-29 212841" src="https://github.com/user-attachments/assets/d223ffb9-9d56-4a80-9cd2-2f5540fd5469" />
 
-Add screenshots of UI, graph, and results here
+
 
 🎥 Demo Video
 
-Add your demo video link here
 
 🔬 How It Works
 User inputs marks for subjects
